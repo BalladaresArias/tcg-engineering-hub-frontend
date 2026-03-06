@@ -1,7 +1,7 @@
 import axios from 'axios'
 
 const api = axios.create({
-  baseURL: 'http://127.0.0.1:8000/api/v1',
+  baseURL: 'https://tcg-engineering-hub-backend-production.up.railway.app/api/v1',
   withCredentials: false,
   headers: {
     'Content-Type': 'application/json',
